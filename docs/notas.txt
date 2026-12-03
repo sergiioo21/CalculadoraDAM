@@ -1,0 +1,5 @@
+fetch: Descarga los cambios y referencias del remoto a tu repositorio local sin fusionarlos en tu rama actual.
+pull: Descarga los cambios del remoto y los fusiona automáticamente en la rama en la que estás trabajando.
+push: Sube tus commits y ramas locales al repositorio remoto (por ejemplo, en GitHub).
+merge: Une el historial y los cambios de una rama dentro de otra rama.
+clone: Crea una copia local completa de un repositorio remoto existente, incluyendo su historial.
