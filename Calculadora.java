@@ -8,8 +8,14 @@ public class Calculadora {
         return a - b;
     }
 
+    public static int multiplicar(int a, int b) {
+        return a * b;
+    }
+
     public static void main(String[] args) {
+        System.out.println("Bienvenido a la calculadora");
         System.out.println("Resultado suma: " + sumar(4, 6));
         System.out.println("Resultado resta: " + restar(10, 4));
+        System.out.println("Resultado multiplicación: " + multiplicar(3, 5));
     }
 }
